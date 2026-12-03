@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportes Escolares</title>
+</head>
+<body>
+
+    <h1>Reportes Escolares</h1>
+    <p>Sistema de reportes escolares</p>
+
+    <h2>Registrar reporte</h2>
+
+    <form id="formulario">
+        <select id="categoria" required>
+            <option value="">Selecciona categoría</option>
+            <option value="Limpieza">Limpieza</option>
+            <option value="Instalaciones">Instalaciones</option>
+            <option value="Bullying">Bullying</option>
+            <option value="Otros">Otros</option>
+        </select>
+
+        <br><br>
+
+        <textarea id="descripcion"
+        placeholder="Describe el problema..."
+        required></textarea>
+
+        <br><br>
+
+        <button type="submit">Enviar reporte</button>
+    </form>
+
+    <h2>Estadísticas</h2>
+    <p id="total">Total: 0</p>
+    <p id="pendientes">Pendientes: 0</p>
+    <p id="resueltos">Resueltos: 0</p>
+
+    <h2>Reportes registrados</h2>
+
+    <select id="filtro">
+        <option value="Todos">Todos</option>
+        <option value="Limpieza">Limpieza</option>
+        <option value="Instalaciones">Instalaciones</option>
+        <option value="Bullying">Bullying</option>
+        <option value="Otros">Otros</option>
+    </select>
+
+    <div id="listaReportes"></div>
+
+    <br>
+
+    <button id="borrarTodos" type="button">
+        Borrar todos los reportes
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
