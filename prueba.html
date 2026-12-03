@@ -4,13 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reportes Escolares</title>
-</head>
-<body>
 
+    <style>
+        /*estilos css*/
+
+        #estadisticas, #reportes {
+            display: none;
+        }
+    </style>
+</head>
+
+
+<body>
+    
     <h1>Reportes Escolares</h1>
     <p>Sistema de reportes escolares</p>
-
-    <h2>Registrar reporte</h2>
+Ayúdanos a mejorar nuestra comunidad escolar. Registra los problemas que encuentres en las instalaciones de la escuela.
+  <p></p>
+    <nav>
+        <a href="#inicio" onclick="mostrarSeccion('inicio')">Inicio</a>
+        <a href="#estadisticas" onclick="mostrarSeccion('estadisticas')">estadísticas</a>
+        <a href="#reportes" onclick="mostrarSeccion('reportes')">Reportes registrados</a>
+    </nav>
+    
+    <section id="inicio">
+  <p> <br>
+    
 
     <form id="formulario">
         <select id="categoria" required>
@@ -32,13 +51,20 @@
         <button type="submit">Enviar reporte</button>
     </form>
 
+    </section>
+ <section id="estadisticas">
+
     <h2>Estadísticas</h2>
+    Consulta el total de reportes registrados, los problemas pendientes de atención y aquellos que han sido solucionados.
+    <p>
     <p id="total">Total: 0</p>
     <p id="pendientes">Pendientes: 0</p>
     <p id="resueltos">Resueltos: 0</p>
-
+</section>
+<section id="reportes">
     <h2>Reportes registrados</h2>
-
+     En este apartado podrás consultar los reportes registrados, filtrarlos por categoría y conocer su estado actual.
+    <p>
     <select id="filtro">
         <option value="Todos">Todos</option>
         <option value="Limpieza">Limpieza</option>
@@ -54,7 +80,7 @@
     <button id="borrarTodos" type="button">
         Borrar todos los reportes
     </button>
-
+</section>
     <script src="script.js"></script>
 
 </body>

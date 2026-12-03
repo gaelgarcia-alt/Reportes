@@ -133,3 +133,14 @@ function mostrarEstadisticas() {
 
 // Iniciar página
 mostrarReportes();
+
+/*Navegacion entre secciones*/
+function mostrarSeccion(id) {
+    document.querySelectorAll("section").forEach(function(seccion) {
+        seccion.style.display = "none";
+    });
+
+    document.getElementById(id).style.display = "block";
+}
+
+mostrarSeccion("inicio");
