@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportes Escolares</title>
+
+    <style>
+      #estadisticas, #reportes {
+    display: none;
+}
+
+body {
+    background-color: rgb(187, 255, 196);
+    font-family: Arial;
+    text-align: center;
+}
+
+img {
+    width: 250px;
+    border-radius: 60%;
+}
+
+h1, h2 {
+    color: darkgreen;
+}
+
+nav {
+    background-color: green;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+select, textarea {
+    padding: 10px;
+    width: 70%;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#borrarTodos {
+    background-color: red;
+}
+
+footer {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+    </style>
+</head>
+
+
+<body>
+    
+    <h1>Reportes Escolares</h1>
+    <p>Sistema de reportes escolares</p>
+Ayúdanos a mejorar nuestra comunidad escolar. Registra los problemas que encuentres en las instalaciones de la escuela.
+  <p></p>
+  <img src="IMG/imagen3.jpg" width="250">
+    <nav>
+        <a href="#inicio" onclick="mostrarSeccion('inicio')">Inicio</a>
+        <a href="#estadisticas" onclick="mostrarSeccion('estadisticas')">estadísticas</a>
+        <a href="#reportes" onclick="mostrarSeccion('reportes')">Reportes registrados</a>
+    </nav>
+    
+    <section id="inicio">
+  <p> <br>
+    
+
+    <form id="formulario">
+        <select id="categoria" required>
+            <option value="">Selecciona categoría</option>
+            <option value="Limpieza">Limpieza</option>
+            <option value="Instalaciones">Instalaciones</option>
+            <option value="Bullying">Bullying</option>
+            <option value="Otros">Otros</option>
+        </select>
+
+        <br><br>
+
+        <textarea id="descripcion"
+        placeholder="Describe el problema..."
+        required></textarea>
+
+        <br><br>
+
+        <button type="submit">Enviar reporte</button>
+    </form>
+
+    </section>
+ <section id="estadisticas">
+
+    <h2>Estadísticas</h2>
+    Consulta el total de reportes registrados, los problemas pendientes de atención y aquellos que han sido solucionados.
+    <p>
+    <p id="total">Total: 0</p>
+    <p id="pendientes">Pendientes: 0</p>
+    <p id="resueltos">Resueltos: 0</p>
+</section>
+<section id="reportes">
+    <h2>Reportes registrados</h2>
+     En este apartado podrás consultar los reportes registrados, filtrarlos por categoría y conocer su estado actual.
+    <p>
+    <select id="filtro">
+        <option value="Todos">Todos</option>
+        <option value="Limpieza">Limpieza</option>
+        <option value="Instalaciones">Instalaciones</option>
+        <option value="Bullying">Bullying</option>
+        <option value="Otros">Otros</option>
+    </select>
+
+    <div id="listaReportes"></div>
+
+    <br>
+
+    <button id="borrarTodos" type="button">
+        Borrar todos los reportes
+    </button>
+    <img src="IMG/imagen2.jpg" width="250">
+</section>
+
+<footer>
+    <h3>Integrantes del equipo</h3>
+    <p>Cristian Gael García Manjarrez</p>
+    <p>Haziel Alexis Zavaleta Reza</p>
+    <p>José Luis Villafuerte Rivera</p>
+    <p>Grupo: 305</p>
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
